@@ -1,0 +1,76 @@
+/* Fondo general */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #161518;
+  font-family: sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* Título */
+.container h1 {
+  color: #FFAFF0;
+  font-size: clamp(1.2rem, 5vw, 2rem);
+}
+
+/* Tablero — se adapta al ancho de pantalla */
+.board-wrapper {
+  width: min(500px, 90vw);  /* 👈 nunca supera 500px ni el 90% de la pantalla */
+}
+
+/* Botón reiniciar */
+.reset-button {
+  background-color: #F092DD;
+  color: #392F5A;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: clamp(14px, 3vw, 16px);
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.reset-button:hover {
+  background-color: #EEC8E0;
+}
+
+.reset-button:active {
+  transform: scale(0.97);
+}
+
+/* Mensajes de fin de partida */
+.container h2 {
+  color: #F092DD;
+  font-size: clamp(1rem, 4vw, 1.5rem);
+}
+
+/* Tablets */
+@media (max-width: 600px) {
+  .container {
+    padding: 12px;
+    gap: 12px;
+  }
+}
+
+/* Móviles pequeños */
+@media (max-width: 360px) {
+  .board-wrapper {
+    width: 95vw;
+  }
+}
